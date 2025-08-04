@@ -1,0 +1,76 @@
+{
+  "users": {
+    "0": {
+      "sudoList": [],
+      "tagAudioPath": "tag.mp3",
+      "antilink": false,
+      "response": true,
+      "autoreact": false,
+      "prefix": ".",
+      "reaction": "🥷🏽",
+      "mode": "public"
+    },
+    "50955001336": {
+      "sudoList": [],
+      "tagAudioPath": "tag.mp3",
+      "antilink": false,
+      "response": true,
+      "autoreact": false,
+      "prefix": ".",
+      "reaction": "🌹",
+      "mode": "public"
+    },
+    "237689360833": {
+      "sudoList": [],
+      "tagAudioPath": "tag.mp3",
+      "antilink": false,
+      "response": true,
+      "autoreact": false,
+      "prefix": ".",
+      "reaction": "🌹",
+      "welcome": false,
+      "mode": "public"
+    },
+    "221766299582": {
+      "sudoList": [],
+      "tagAudioPath": "tag.mp3",
+      "antilink": false,
+      "response": true,
+      "autoreact": false,
+      "prefix": ".",
+      "reaction": "🌹",
+      "mode": "public"
+    },
+    "224621881569": {
+      "sudoList": [],
+      "tagAudioPath": "tag.mp3",
+      "antilink": false,
+      "response": true,
+      "autoreact": false,
+      "prefix": ".",
+      "reaction": "🌹",
+      "mode": "Private"
+    },
+    "22545406533": {
+      "sudoList": [
+        "4915224742517@s.whatsapp.net"
+      ],
+      "tagAudioPath": "tag.mp3",
+      "antilink": true,
+      "response": true,
+      "autoreact": false,
+      "prefix": [],
+      "welcome": true
+    },
+    "2250545406533": {
+      "sudoList": [],
+      "tagAudioPath": "tag.mp3",
+      "antilink": false,
+      "response": true,
+      "autoreact": false,
+      "prefix": ".",
+      "reaction": "🌹",
+      "mode": "Private"
+    }
+  }
+}
